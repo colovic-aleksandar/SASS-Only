@@ -1,0 +1,50 @@
+$primarni-font: Helvetica, sans-serif;
+$boja-pozadine: #f6f7fa;
+$primarna-boja: #5d21d2;
+$padding-default: 10px;
+
+.header {
+    background-color: $boja-pozadine;
+    color: black;
+    padding: $padding-default;
+}
+.footer {
+    background-color: $primarna-boja;
+    color: black;
+    padding: $padding-default;
+}
+body {
+    font-family: $primarni-font;
+    color: $boja-pozadine;
+}
+nav.navigacija {
+    ul.list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+
+        li.list-item {
+            display: flex;
+            a.link {
+                display: block;
+                padding: 10px 15px;
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+@mixin truncate($line) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: $line;
+}
+
+.container {
+    @include truncate(3);
+}
+.obavestenje {
+    @include truncate(3);
+}

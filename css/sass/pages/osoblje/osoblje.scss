@@ -1,0 +1,74 @@
+@import "../../style";
+
+.profile {
+  position: relative;
+  margin-top: 125px;
+  width: 70%;
+}
+
+section.wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  margin-top: 7rem;
+
+  .profile-info {
+    margin-top: 20px;
+    .zaposleni {
+      @media only screen and (min-width: 992px) {
+        .content {
+          padding-right: 0px !important;
+        }
+      }
+    }
+    .info {
+      input {
+        margin-left: 12px;
+      }
+      input,
+      option,
+      select {
+        border-radius: 5px;
+        border: 1px solid rgb(235, 235, 235);
+        padding: 5px;
+        color: $silver-chalice;
+
+        &::placeholder {
+          color: $silver-chalice;
+        }
+        &:focus,
+        &:active {
+          outline: none;
+          border-color: $purple;
+          box-shadow: 0 0 0 0.1rem $purple-box-shadow;
+        }
+      }
+
+      &__osoblje {
+        border-radius: 15px;
+        box-shadow: 0px 2px 6px $white-box-shadow;
+        text-align: center;
+        background-color: $white;
+        padding: 50px;
+        display: flex;
+        margin-bottom: 50px;
+        justify-content: center;
+        flex-direction: column;
+        .p {
+          color: $p-text;
+        }
+        span.email,
+        i {
+          font-size: $size-nav-icon-sm !important;
+        }
+
+        .profilepicture {
+          border-radius: 50%;
+          width: 70px;
+          align-self: center;
+        }
+      }
+    }
+  }
+}
+

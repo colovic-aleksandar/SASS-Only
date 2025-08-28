@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;700;800&family=Roboto:wght@100;400;500;700;900&display=swap"
+    rel="stylesheet">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../static/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/sass/pages/dashboard/dashboard.css">
+  <!-- css za ikonice -->
+  <link rel="stylesheet" href="../css/ikonice.css">
+
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+  <title>Dashboard</title>
+</head>
+
+<body>
+  <div id="sidebar" class="sidebar d-flex flex-column justify-content-between bg-white">
+    <div class="sidebar__header d-flex justify-content-center">
+      <img src="../slike/logo.png" alt="logo">
+      <h3 id="logo_text">ATVSSNIS</h3>
+    </div>
+    <div class="sidebar__content ">
+      <ul>
+        <li class="active">
+          <div class="icon-dashbfull d-inline "></div>
+          <a class="navbar__link" href="./dashboard.html"> Dashboard</a>
+        </li>
+        <li>
+          <div class="icon-noteadd d-inline"></div>
+          <a class="navbar__link" href="./predmeti/predmeti-tabela.html">Predmeti</a>
+        </li>
+        <li>
+          <div class="icon-user d-inline"></div>
+          <a class="navbar__link" href="./osoblje.html">Osoblje</a>
+        </li>
+        <li>
+          <div class="icon-document-edit d-inline"></div>
+          <a class="navbar__link" href="./about.html">O Nama</a>
+        </li>
+      </ul>
+    </div>
+    <div class="sidebar__footer d-flex justify-content-center text-center px-3">
+      <small>Made by Aleksandar Colovic</small>
+    </div>
+  </div>
+  <header id="navbar" class="navbar">
+    <a href="./dashboard.html">
+      <img class="navbar-logo d-inline d-md-none" src="../slike/logo.png" alt="logo" />
+    </a>
+    <i class="fas fa-bars hamburger d-inline d-md-none" id="hamburger"></i>
+    <nav class="navbar__content bg-white ">
+      <ul id="dropdownContainer" class="navbar__content_item d-none">
+        <li onclick="window.location='./profil.html'">
+          <i class="far fa-user"></i>
+          <a class="navbar__link" href="./profil.html"> Marko Markovic (Profil) </a>
+        </li>
+        <li onclick="window.location='./dashboard.html'">
+          <div class="icon-dashbfull active d-inline"></div>
+          <a class="navbar__link active" href="./dashboard.html"> Dashboard</a>
+        </li>
+        <li onclick="window.location='predmeti/predmeti-tabela.html'">
+          <i class="far fa-window-maximize"></i>
+          <a class="navbar__link" href="predmeti/predmeti-tabela.html">Predmeti</a>
+        </li>
+        <li onclick="window.location='./osoblje.html'">
+          <i class="far fa-users"></i>
+          <a class="navbar__link" href="./osoblje.html">Osoblje</a>
+        </li>
+        <li onclick="window.location='./about.html'">
+          <div class="icon-document-edit d-inline"></div>
+          <a class="navbar__link" href="./about.html">O Nama</a>
+        </li>
+        <li onclick="window.location='./login.html'">
+          <a class="navbar__link" href="./login.html">Logout</a>
+        </li>
+      </ul>
+      <div class="navbar__content_item dropdown show d-none d-md-inline">
+        <div class="icon-chat d-inline" role="button" id="dropdownMenuLink1" data-toggle="dropdown" aria-haspopup="true"
+          aria-expanded="false">
+          <div style="cursor: pointer" class="path1 d-inline"></div>
+          <div style="cursor: pointer" class="path2 d-inline"></div>
+        </div>
+        <div class="dropdown-menu" aria-labelledby="dropdownMenuLink1">
+          <a class="dropdown-item" href="#">No new messages</a>
+        </div>
+      </div>
+      <div class="navbar__content_item dropdown show d-none d-md-inline">
+        <div class="icon-bellnotif d-inline" role="button" id="dropdownMenuLink" data-toggle="dropdown"
+          aria-haspopup="true" aria-expanded="false">
+          <div style="cursor: pointer" class="path1 d-inline"></div>
+          <div style="cursor: pointer" class="path2 d-inline"></div>
+        </div>
+        <div class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+          <a class="dropdown-item" href="#">Notification</a>
+        </div>
+      </div>
+      <div class="navbar__content_item dropdown show d-none d-md-inline">
+        <div class="d-inline" role="button" id="dropdownMenuLink2" data-toggle="dropdown" aria-haspopup="true"
+          aria-expanded="false">
+          <div class="path1 d-inline"></div>
+          <span style="cursor: pointer"> Marko Markovic</span>
+          <div class="icon-arrowdwn d-inline pl-1"></div>
+          <img class="ml-3 profilepicture" src="../slike/teacher-sm.png" alt="profile-picture" />
+        </div>
+        <div class="dropdown-menu" aria-labelledby="dropdownMenuLink2">
+          <a class="dropdown-item" href="./profil.html">Profile</a>
+          <a class="dropdown-item" href="./login.html">Log Out</a>
+        </div>
+      </div>
+      <span class="navbar__content_item d-none d-md-inline">
+      </span>
+    </nav>
+  </header>
+  <main>
+    <section class="wrapper mt-3">
+      <div class="row dash dash-beleske">
+        <article class="col-12 col-lg-8  ">
+          <div class="beleske bg-white p-5">
+            <h3 class="beleske-heading">Beleške</h3>
+            <div class="beleska beleska1">
+              <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam repellat sapiente
+                nihil
+                dolorum quo omnis dolorem perspiciatis, earum eveniet? Magnam sequi doloremque tempora
+                commodi,
+                fugit et libero iste officiis. Quibusdam?</span>
+            </div>
+            <div class="beleska beleska2">
+              <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam repellat sapiente
+                nihil
+                dolorum quo omnis dolorem perspiciatis, earum eveniet? Magnam sequi doloremque tempora
+                commodi,
+                fugit et libero iste officiis. Quibusdam?</span>
+            </div>
+            <div class="row d-flex justify-content-center">
+              <div class="btn btn-outline"><span class="btn-add">Prikazi Sve</span></div>
+            </div>
+          </div>
+        </article>
+        <aside class="col-12 col-lg-4 mt-3 mt-lg-0 ">
+          <div class="schedule pb-3 ">
+            <h2>Današnji Live Stream</h2>
+            <ul>
+              <li data-time="🕐 &nbsp; 10:15">
+                <span>Objektno Orijentisano Programiranje</span>
+                <a href="#">link</a>
+              </li>
+              <li data-time="🕐 &nbsp; 11:15">
+                <span>Objektno Orijentisano Programiranje</span>
+                <a href="#">link</a>
+              </li>
+              <li data-time="🕐 &nbsp; 12:15">
+                <span>Objektno Orijentisano Programiranje</span>
+                <a href="#">link</a>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section class="wrapper mt-3 ">
+      <div class="row dash dash-obavestenja">
+        <article class="col-12">
+          <div class="obavestenja bg-white p-5">
+            <h3 class="obavestenja-heading">Poslednja obaveštenja</h3>
+            <div class="obavestenje obavestenje1">
+              <h4 data-date="24.05.2021.">Obavestenje 1</h4>
+              <div class="d-flex justify-content-center">
+                <span class="obavestenje-tekst">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam repellat
+                  sapiente
+                  nihil
+                  dolorum quo omnis dolorem perspiciatis, earum eveniet? Magnam sequi doloremque tempora
+                  commodi,
+                  fugit et libero iste officiis. Quibusdam?</span>
+                <div class="btn btn-outline btn-add"></div>
+              </div>
+            </div>
+            <div class="obavestenje obavestenje2">
+              <h4 data-date="25.05.2021.">Obavestenje 2</h4>
+              <div class="d-flex justify-content-center">
+                <span class="obavestenje-tekst">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam repellat
+                  sapiente
+                  nihil
+                  dolorum quo omnis dolorem perspiciatis, earum eveniet? Magnam sequi doloremque tempora
+                  commodi,
+                  fugit et libero iste officiis. Quibusdam?</span>
+                <div class="btn btn-outline btn-add"></div>
+              </div>
+            </div>
+            <div class="obavestenje obavestenje3">
+              <h4 data-date="26.05.2021.">Obavestenje 3</h4>
+              <div class="d-flex justify-content-center">
+                <span class="obavestenje-tekst">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam repellat
+                  sapiente
+                  nihil
+                  dolorum quo omnis dolorem perspiciatis, earum eveniet? Magnam sequi doloremque tempora
+                  commodi,
+                  fugit et libero iste officiis. Quibusdam?</span>
+                <div class="btn btn-outline btn-add"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Zavrsava se tabela -->
+  <script src="../javascript/script.js"></script>
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js"
+    integrity="sha384-cs/chFZiN24E4KMATLdqdvsezGxaGsi4hLGOzlXwp5UZB1LY//20VyM2taTB4QvJ"
+    crossorigin="anonymous"></script>
+  <script src="../static/bootstrap/js/bootstrap.min.js"></script>
+  <script src="../javascript/sidebar.js"></script>
+
+</body>
+
+</html>

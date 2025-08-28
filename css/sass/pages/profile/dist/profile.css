@@ -1,0 +1,298 @@
+@import '../../../ikonice.css';
+a {
+  color: #606060;
+}
+
+.position {
+  min-height: 100vh;
+}
+.position .row {
+  padding: 20px;
+}
+.position .row .login {
+  background-color: white;
+  border-radius: 15px;
+  width: 400px;
+  position: relative;
+  box-shadow: 0px 2px 6px #00000004;
+}
+.position .row .login .header p,
+.position .row .login span {
+  color: #5d21d2;
+  font-size: x-large;
+}
+.position .row .login .img__container {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #5d21d2;
+}
+.position .row .login .header h3 {
+  color: #5d21d2;
+  font-weight: 700;
+}
+.position .row .login .header h3::after {
+  content: "NIS";
+  font-weight: 400;
+}
+.position .row .login p span {
+  font-weight: 300;
+}
+.position .row .login input {
+  font-family: "Poppins", sans-serif !important;
+}
+.position .row .login .form-control:focus {
+  border-color: #5d21d2;
+  box-shadow: 0 0 0 0.1rem #5c21d249;
+}
+.position .row .login-small {
+  font-size: 10px;
+  cursor: pointer;
+}
+.position .row .login a {
+  cursor: pointer;
+}
+.position .row .login a:hover {
+  color: #7546d3;
+  text-decoration: none;
+}
+.position .row .login .checkbox {
+  padding-top: 5px;
+}
+.position .row .login label[for=checkbox] {
+  margin-bottom: 1px;
+  margin-left: 5px;
+  font-size: 12px;
+  color: #606060;
+}
+.position .row .login .forgot__password {
+  font-size: 12px;
+}
+.position .row .login form {
+  width: 100%;
+}
+.position .row .login form input[type=email],
+.position .row .login form input[type=password] {
+  width: 100%;
+  border: 0px;
+  background-color: #F6F7FA;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.btn {
+  padding: 4px 20px;
+  border-radius: 50px;
+  line-height: 2;
+  width: 110px;
+}
+.btn-solid {
+  color: white;
+  background: linear-gradient(to left, #5d21d2 50%, #7546d3 50%) right;
+  background-size: 200%;
+  transition: 0.2s ease-out;
+}
+.btn-solid:hover {
+  background-position: left;
+  color: white;
+}
+
+.register {
+  text-align: center;
+  margin-top: 5px;
+}
+
+* {
+  font-size: 13px;
+  font-family: "Poppins" sans-serif, sans-serif;
+}
+
+body {
+  background-color: #F6F7FA;
+  font-size: 12;
+  font-family: "Poppins" sans-serif;
+  color: #000;
+}
+
+body {
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+.sidebar {
+  width: 5%;
+  height: 100%;
+  transition: 0.4s;
+  position: fixed;
+  top: 0px;
+}
+.sidebar__header {
+  padding-top: 15px;
+  color: #5d21d2;
+}
+.sidebar__header img {
+  width: 50px;
+  height: auto;
+}
+.sidebar__header h3 {
+  transition: 1s;
+  display: none;
+  padding-top: 10px;
+}
+.sidebar__content {
+  display: flex;
+  justify-content: center;
+}
+.sidebar__content ul {
+  padding-left: 0px;
+}
+.sidebar__content ul li {
+  width: fit-content;
+  list-style: none;
+  margin-top: 35px;
+}
+.sidebar__content ul li [class^=icon-]::before,
+.sidebar__content ul li [class*=" icon-"]::before {
+  transition: 0.5s;
+  font-size: 2rem !important;
+  color: #5d21d2;
+}
+.sidebar__content ul li .navbar__link {
+  display: none;
+  font-size: 18px;
+  font-family: "Poppins" sans-serif;
+  color: #000;
+  color: #5d21d2;
+}
+.sidebar__content ul li .navbar__link:hover {
+  text-decoration: none;
+  cursor: pointer;
+}
+.sidebar__content ul li:hover {
+  border-bottom: 1px solid #5d21d2;
+}
+.sidebar__content ul li.active {
+  border-bottom: none;
+}
+.sidebar__content ul .navbar__link .active {
+  text-decoration: underline;
+}
+.sidebar:hover .sidebar__content li [class^=icon-]::before,
+.sidebar:hover .sidebar__content li [class*=" icon-"]::before {
+  font-size: 1.1rem !important;
+}
+.sidebar:hover .sidebar__content li .navbar__link {
+  opacity: 1;
+  display: inline;
+}
+
+.navbar {
+  transition: ease-in-out 0.3s;
+  position: fixed;
+  top: 0;
+  left: 5%;
+  width: 100%;
+  height: 50px;
+}
+@media only screen and (max-width: 768px) {
+  .navbar {
+    z-index: 2;
+    background-color: #fff;
+    left: 0px !important;
+  }
+}
+.navbar__content {
+  position: fixed;
+  right: 10px;
+}
+.navbar__content_item {
+  padding-right: 15px;
+  font-size: 16px;
+}
+.navbar__content_item .profilepicture {
+  border-radius: 50%;
+}
+.navbar__content_item .icon-chat {
+  margin-top: 15px;
+}
+.navbar__content_item .icon-chat .path2:before {
+  font-size: 17px !important;
+}
+.navbar__content_item .icon-bellnotif .path1:before,
+.navbar__content_item .icon-bellnotif .path2:before {
+  font-size: 17px !important;
+  cursor: pointer;
+}
+.navbar__content_item .dropdown-item:active {
+  background-color: #F6F7FA;
+  color: #5d21d2;
+}
+
+.profile {
+  position: relative;
+  margin-top: 125px;
+  width: 70%;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
+.wrapper .profile-info {
+  margin-top: 20px;
+}
+.wrapper .profile-info .info {
+  border-radius: 15px;
+  box-shadow: 0px 2px 6px #00000004;
+}
+.wrapper .profile-info .info .profilepicture {
+  border-radius: 50%;
+  width: 80px;
+  align-self: center;
+}
+
+.btn {
+  padding: 5px 15px;
+  border-radius: 50px;
+  line-height: 2;
+}
+.btn-outline {
+  border: 1px solid #5d21d2;
+  color: #5d21d2;
+  background: linear-gradient(to left, transparent 50%, #5d21d2 50%) right;
+  background-size: 200%;
+  transition: 0.2s ease-out;
+}
+.btn-outline:hover {
+  color: white;
+  background-position: left;
+}
+.btn-solid {
+  color: white;
+  background: linear-gradient(to left, #5d21d2 50%, #7546d3 50%) right;
+  background-size: 200%;
+  transition: 0.2s ease-out;
+}
+.btn-solid:hover {
+  background-position: left;
+  color: white;
+}
+.btn-add::before {
+  content: "+ ";
+}
+
+@media only screen and (max-width: 768px) {
+  #sidebar {
+    display: none !important;
+  }
+
+  .beleske,
+.schedule {
+    min-width: 200px !important;
+  }
+
+  .dash {
+    width: 100% !important;
+  }
+}

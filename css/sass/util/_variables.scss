@@ -1,0 +1,80 @@
+// COLOR VARIABLES
+
+$purple: #5d21d2;
+$purple-bg: rgba(97, 50, 168, 0.05);
+$purple-hover: #7546d3;
+$purple-box-shadow: #5d21d222;
+$white-background: #f6f7fa;
+$white-background-opacity-60: #f6f7fa94;
+$white: white;
+$white-text: $white;
+$border-white: #eaeaea;
+$white-box-shadow: #00000004;
+$heading-text: #0f0f0f;
+$p-text: #606060;
+$place-text: #828284;
+$silver-chalice: #aaa;
+$black: #000;
+
+// Fonts Variables
+
+// font family
+
+$standard-font: "Open-Sans", sans-serif;
+$heading-font: "Roboto", sans-serif;
+
+// font size
+//Note: html size iz 62.5% so 1rem=10px
+$size-exa: 12rem;
+$size-peta: 10rem;
+$size-tera: 9.6rem;
+$size-giga: 8rem;
+$size-mega: 7.4rem;
+$size-kilo: 7rem;
+$size-h1-big: 6.4rem;
+$size-h1: 5rem;
+$size-h2-big: 4.2rem;
+$size-h2: 4rem;
+$size-h3: 3rem;
+$size-logo:2.6rem;
+$size-h4: 2.4rem;
+$size-h5: 2.2rem;
+$size-nav-icon:2rem;
+$size-h6: 1.8rem;
+$size-default: 1.8rem;
+$size-p: 1.8rem;
+$size-minor-big: 1.6rem;
+$size-minor: 1.3rem;
+$size-milli: 1.2rem;
+$size-nav-icon-sm:1.1rem;
+$size-micro: 1rem;
+
+// font weight
+$weight-light: 300;
+$weight-medium: 500;
+$weight-semi-bold: 600;
+$weight-bold: 700;
+$weight-default: $weight-semi-bold;
+//line height
+$lh-small: 0.825;
+$lh--1: 1;
+$lh--1-1: 1.1;
+$lh--1-15: 1.15;
+$lh--1-2: 1.2;
+$lh--1-3: 1.3;
+$lh--1-4: 1.4;
+$lh--1-5: 1.5;
+$lh--1-6: 1.6;
+$lh--1-default: $lh--1-15;
+$lh--1-7: 1.7;
+$lh--1-8: 1.8;
+$lh--2: 2;
+
+//case
+$upper: uppercase;
+$lower: lowercase;
+
+//style
+$st-nm: normal;
+$st-it: itallic;
+$st-ob: oblique;

@@ -1,0 +1,126 @@
+@import "../../style";
+
+.dash {
+  position: relative;
+  margin-top: 125px;
+  width: 70%;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+
+  .dash-beleske {
+    .beleske {
+      min-width: 400px;
+      border-radius: 15px;
+      padding: 3px 15px;
+      box-shadow: 0px 2px 6px $white-box-shadow;
+
+      .beleske-heading {
+        margin-left: 10px;
+        margin-bottom: 10px;
+      }
+      .beleska {
+        @include content();
+      }
+    
+    }
+
+    .schedule {
+      height: 100%;
+      min-width: 200px;
+      color: $white;
+      padding: 0px 15px;
+      background-color: $purple;
+      border-radius: 15px;
+      box-shadow: 0px 10px 30px $purple-box-shadow;
+
+      h2 {
+        font-size: $size-micro;
+        padding-top: 15px;
+        padding-bottom: 5px;
+        font-weight: lighter;
+      }
+
+      ul {
+        padding-left: 0px;
+
+        li {
+          display: flex;
+          justify-content: space-between;
+
+          margin: 10px 0px;
+          padding-right: 10px;
+
+          &::before {
+            content: attr(data-time);
+          }
+
+          a {
+            color: $white;
+            text-decoration: underline;
+
+            &:hover {
+              color: rgba(255, 255, 255, 0.7);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .dash-obavestenja {
+    margin-top: 20px;
+
+    .obavestenja {
+      border-radius: 15px;
+      box-shadow: 0px 2px 6px $white-box-shadow;
+
+      .obavestenja-heading {
+        margin-left: 15px;
+        margin-bottom: 10px;
+      }
+
+      .obavestenje {
+        @include content();
+
+        padding: 15px;
+
+        h4 {
+          &::after {
+            content: " " attr(data-date);
+            font-weight: normal;
+            color: $p-text;
+            font-size: $size-micro;
+            padding-left: 10px;
+          }
+        }
+
+        .obavestenje-tekst {
+          @include truncate(2);
+        }
+
+        .btn-add {
+          padding: 2px 15px;
+          line-height: $lh--1-7;
+          max-height: 25px;
+          max-width: 50px;
+          margin: 0px 10px;
+        }
+      }
+    }
+  }
+}
+
+
+
+@media only screen and (max-width: 768px) {
+ 
+  .beleske,
+  .schedule {
+    min-width: 200px !important;
+  }
+
+}

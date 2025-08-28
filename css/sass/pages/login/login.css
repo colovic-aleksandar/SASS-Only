@@ -1,0 +1,116 @@
+a {
+  color: #606060;
+}
+
+.position {
+  min-height: 100vh;
+}
+
+.position .row {
+  padding: 20px;
+}
+
+.position .row .login {
+  background-color: white;
+  border-radius: 15px;
+  width: 400px;
+  position: relative;
+  -webkit-box-shadow: 0px 2px 6px #00000004;
+          box-shadow: 0px 2px 6px #00000004;
+}
+
+.position .row .login .img__container {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #5d21d2;
+}
+
+.position .row .login .header h3 {
+  color: #5d21d2;
+  font-weight: 700;
+}
+
+.position .row .login .header h3::after {
+  content: "NIS";
+  font-weight: 300;
+}
+
+.position .row .login input {
+  font-family: "Open-Sans", sans-serif !important;
+}
+
+.position .row .login .form-control:focus {
+  border-color: #5d21d2;
+  -webkit-box-shadow: 0 0 0 0.1rem #5d21d222;
+          box-shadow: 0 0 0 0.1rem #5d21d222;
+}
+
+.position .row .login-small {
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.position .row .login a {
+  cursor: pointer;
+}
+
+.position .row .login a:hover {
+  color: #7546d3;
+  text-decoration: none;
+}
+
+.position .row .login .checkbox {
+  padding-top: 5px;
+}
+
+.position .row .login label[for="checkbox"] {
+  margin-bottom: 1px;
+  margin-left: 5px;
+  font-size: 1.2rem;
+  color: #606060;
+}
+
+.position .row .login .forgot__password {
+  font-size: 1.2rem;
+}
+
+.position .row .login form {
+  width: 100%;
+}
+
+.position .row .login form input[type="email"],
+.position .row .login form input[type="password"] {
+  width: 100%;
+  border: 0px;
+  background-color: #f6f7fa;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.btn {
+  padding: 4px 20px;
+  border-radius: 50px;
+  line-height: 2;
+  width: 110px;
+}
+
+.btn-solid {
+  color: white;
+  background: -webkit-gradient(linear, right top, left top, color-stop(50%, #5d21d2), color-stop(50%, #7546d3)) right;
+  background: linear-gradient(to left, #5d21d2 50%, #7546d3 50%) right;
+  background-size: 200%;
+  -webkit-transition: 0.2s ease-out;
+  transition: 0.2s ease-out;
+}
+
+.btn-solid:hover {
+  background-position: left;
+  color: white;
+}
+
+.register {
+  text-align: center;
+  margin-top: 5px;
+}
+/*# sourceMappingURL=login.css.map */

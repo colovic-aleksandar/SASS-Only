@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;700;800&family=Roboto:wght@100;400;500;700;900&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../../static/bootstrap/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../../css/sass/pages/predmeti/predmeti-tabela/predmeti.css" />
+  <link rel="stylesheet" href="../../css/sass/style.css" />
+  <link rel="stylesheet" href="../../css/ikonice.css" />
+  <link rel="stylesheet" href="../../css/checkbox.css">
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+  <title>Predmeti</title>
+</head>
+
+<body>
+  <div id="sidebar" class="sidebar d-flex flex-column justify-content-between bg-white">
+    <div class="sidebar__header d-flex justify-content-center">
+      <img src="../../slike/logo.png" alt="logo" />
+      <h3 id="logo_text">ATVSSNIS</h3>
+    </div>
+    <div class="sidebar__content">
+      <ul>
+        <li>
+          <div class="icon-dashbempty d-inline"></div>
+          <a class="navbar__link" href="../dashboard.html"> Dashboard</a>
+        </li>
+        <li><i class="fa fa-window-maximize"></i>
+          <a class="navbar__link" href="../predmeti/predmeti-tabela.html">Predmeti</a>
+        </li>
+        <li>
+          <div class="icon-user d-inline"></div>
+          <a class="navbar__link" href="../osoblje.html">Osoblje</a>
+        </li>
+        <li>
+          <div class="icon-document-edit d-inline"></div>
+          <a class="navbar__link" href="../about.html">O Nama</a>
+        </li>
+      </ul>
+    </div>
+    <div class="sidebar__footer d-flex justify-content-center text-center px-3">
+      <small>Made by Aleksandar Colovic</small>
+    </div>
+  </div>
+  <header id="navbar" class="navbar">
+    <a href="../dashboard.html">
+      <img class="navbar-logo d-inline d-md-none" src="../../slike/logo.png" alt="logo" />
+      </a>
+    <i class="fas fa-bars hamburger d-inline d-md-none" id="hamburger"></i>
+    <nav class="navbar__content bg-white ">
+      <ul id="dropdownContainer" class="navbar__content_item d-none">
+        <li onclick="window.location='../profil.html'">
+          <i class="far fa-user"></i>
+          <a class="navbar__link" href="../profil.html"> Marko Markovic (Profil) </a>
+        </li>
+        <li onclick="window.location='../dashboard.html'">
+          <div class="icon-dashbempty d-inline"></div>
+          <a class="navbar__link" href="../dashboard.html"> Dashboard</a>
+        </li>
+        <li onclick="window.location='./predmeti-tabela.html'">
+          <i class="fas fa-window-maximize"></i>
+          <a class="navbar__link active" href="./predmeti-tabela.html">Predmeti</a>
+        </li>
+        <li onclick="window.location='../osoblje.html'">
+          <i class="far fa-users"></i>
+          <a class="navbar__link" href="../osoblje.html">Osoblje</a>
+        </li>
+        <li onclick="window.location='../about.html'">
+          <div class="icon-document-edit d-inline"></div>
+          <a class="navbar__link" href="../about.html">O Nama</a>
+        </li>
+        <li onclick="window.location='../login.html'">
+          <a class="navbar__link" href="../login.html">Logout</a>
+        </li>
+      </ul>
+      <div class="navbar__content_item dropdown show d-none d-md-inline">
+        <div class="icon-chat d-inline" role="button" id="dropdownMenuLink1" data-toggle="dropdown" aria-haspopup="true"
+          aria-expanded="false">
+          <div style="cursor: pointer" class="path1 d-inline"></div>
+          <div style="cursor: pointer" class="path2 d-inline"></div>
+        </div>
+        <div class="dropdown-menu" aria-labelledby="dropdownMenuLink1">
+          <a class="dropdown-item" href="#">No new messages</a>
+        </div>
+      </div>
+      <div class="navbar__content_item dropdown show d-none d-md-inline">
+        <div class="icon-bellnotif d-inline" role="button" id="dropdownMenuLink" data-toggle="dropdown"
+          aria-haspopup="true" aria-expanded="false">
+          <div style="cursor: pointer" class="path1 d-inline"></div>
+          <div style="cursor: pointer" class="path2 d-inline"></div>
+        </div>
+        <div class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+          <a class="dropdown-item" href="#">Notification</a>
+        </div>
+      </div>
+      <div class="navbar__content_item dropdown show d-none d-md-inline">
+        <div class="d-inline" role="button" id="dropdownMenuLink2" data-toggle="dropdown" aria-haspopup="true"
+          aria-expanded="false">
+          <div class="path1 d-inline"></div>
+          <span style="cursor: pointer"> Marko Markovic</span>
+          <div class="icon-arrowdwn d-inline pl-1"></div>
+          <img class="ml-3 profilepicture" src="../../slike/teacher-sm.png" alt="profile-picture" />
+        </div>
+        <div class="dropdown-menu" aria-labelledby="dropdownMenuLink2">
+          <a class="dropdown-item" href="../profil.html">Profile</a>
+          <a class="dropdown-item" href="../login.html">Log Out</a>
+        </div>
+      </div>
+      <span class="navbar__content_item d-none d-md-inline">
+      </span>
+    </nav>
+  </header>
+  <main>
+    <section class="wrapper">
+      <div class="row dash predmeti-info predmeti">
+        <article class="col-12">
+            <div class="icon-circle"></div>
+            <div class="icon-arrowlft "></div>
+          <div class="info bg-white p-5">
+           
+            <h1 class="heading ml-4">Objektno Orijentisano Programiranje</h1>
+            <form class="form d-flex align-items-center  align-items-sm-start flex-column mt-5">
+              <h2 class="form-header">Popuni opcije:</h2>
+              <div class="row w-100 justify-content-start pt-2">
+                <div class="form-group  ml-0 col-12 col-md-2 ">
+                  <select class="form-control px-5 text-center " name="sekcija">
+                    <option value="#">Odaberi Sekciju</option>
+                    <option value="obaveza">Obaveza</option>
+                    <option value="literatura">Literatura</option>
+                  </select>
+                </div>
+                <div class="form-group  ml-0  ml-md-5 col-12 col-md-2  ">
+                  <select class="form-control px-5 text-center" name="sekcija">
+                    <option value="#">Tip Obaveze</option>
+                    <option value="Test">Test</option>
+                    <option value="Seminarski">Seminarski</option>
+                    <option value="Drugo">Drugo</option>
+                  </select>
+                </div>
+                <div class="form-group ml-0 ml-md-5 col-12 col-md-2 ">
+                  <input placeholder="Datum Dosavljanja" class="form-control text-center px-4" type="text"
+                    onfocus="(this.type='date')" onblur="(this.type='text')" id="date" />
+                </div>
+              </div>
+              <h2 class="form-header">Dodaj Opis:</h2>
+              <div class="row pt-2 flex-column w-100">
+                <input type="text" placeholder="Naslov" class="form-control w-50 ml-3 form-bg">
+                <textarea name="opis" rows="5" class="form-control ml-3 my-3 form-bg "
+                  placeholder="Dodaj Opis... "></textarea>
+              </div>
+              <h2 class="form-header">
+                Priloži Fajlove:
+              </h2>
+            </form>
+            <div class="drag-area ">
+              <div class="icon"><i class="icon-uploadcloud"></i></div>
+              <span class="form-header mt-3">Prevuci Fajl Ovde</span>
+              <input type="file" hidden>
+              <div class="d-flex button-area w-100 justify-content-end pr-5">
+                <button class="btn-outline btn  ">+ Dodaj Fajlove</button>
+              </div>
+            </div>
+            <div class="row justify-content-center mt-5">
+              <div class="btn btn-solid" id="objavi">
+                Objavi
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="../../javascript/script.js"></script>
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js"
+    integrity="sha384-cs/chFZiN24E4KMATLdqdvsezGxaGsi4hLGOzlXwp5UZB1LY//20VyM2taTB4QvJ"
+    crossorigin="anonymous"></script>
+  <script src="../../static/bootstrap/js/bootstrap.min.js"></script>
+  <script src="../../javascript/sidebar.js"></script>
+</body>
+
+</html>

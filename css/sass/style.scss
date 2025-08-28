@@ -1,0 +1,271 @@
+// Ovde se nalaze stilovi koji se koriste na svakoj stranici
+
+@import "../sass/util/_variables.scss";
+@import "../sass/util/_mixins.scss";
+@import "../sass/util/_extensions.scss";
+@import "../ikonice.css";
+
+* {
+  @include text($size-minor);
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  background-color: $white-background;
+  @include text(1.5rem, $standard-font);
+  height: 100vh;
+  overflow-x: hidden;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $heading-font;
+}
+a {
+  color: $purple;
+  &:hover {
+    color: $purple-hover;
+  }
+}
+.sidebar {
+  h3 {
+    cursor: default;
+    font-size: $size-h4;
+  }
+  width: 5%;
+  height: 100%;
+  transition: 0.4s;
+  position: fixed;
+  top: 0px;
+  z-index: 3;
+
+  &__header {
+    padding-top: 15px;
+    color: $purple;
+
+    img {
+      width: 50px;
+      height: auto;
+    }
+
+    h3 {
+      transition: 1s;
+      display: none;
+      padding-top: 10px;
+    }
+  }
+
+  &__content {
+    display: flex;
+    justify-content: center;
+
+    ul {
+      padding-left: 0px;
+
+      li {
+        width: fit-content;
+        list-style: none;
+        margin-top: 35px;
+
+        [class^="icon-"]::before,
+        [class*=" icon-"]::before,
+        [class^="fa-"]::before,
+        [class*="fa-"]::before {
+          transition: 0.5s;
+          font-size: $size-nav-icon !important;
+          color: $purple;
+        }
+
+        .navbar__link {
+          display: none;
+          @include text(18px);
+          color: $purple;
+
+          &:hover {
+            text-decoration: none;
+            cursor: pointer;
+          }
+        }
+
+        &.active {
+          border-bottom: none;
+        }
+        border-bottom: 1px solid $white;
+
+        &:hover {
+          border-bottom: 1px solid $purple;
+        }
+      }
+
+      .navbar__link .active {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &:hover {
+    .sidebar {
+      &__content {
+        li {
+          [class^="icon-"]::before,
+          [class*=" icon-"]::before,
+          [class^="fa-"]::before,
+          [class*="fa-"]::before {
+            font-size: $size-minor-big !important;
+          }
+
+          .navbar__link {
+            opacity: 1;
+            display: inline;
+          }
+        }
+      }
+    }
+  }
+}
+
+.navbar {
+  @media all and (max-width: 768px) {
+    z-index: 2;
+    background-color: $white;
+    left: 0px !important;
+    border-bottom: 1px solid $purple-bg;
+    display: flex;
+    justify-content: space-between;
+    .navbar-logo {
+      width: 35px;
+    }
+    & > i {
+      margin-right: 15px;
+      font-size: $size-logo;
+      color: $purple-hover !important;
+      cursor: pointer;
+    }
+    img {
+      margin-left: 10px;
+    }
+  }
+
+  transition: ease-in-out 0.3s;
+  position: fixed;
+  top: 0;
+  left: 5%;
+  width: 100%;
+  height: 50px;
+  z-index: 2;
+  background-color: $white;
+  &__content {
+    @media only screen and (max-width: 768px) {
+      left: 0px;
+      width: 100%;
+      top: 50px;
+      li {
+        border-bottom: 1px solid $purple-bg;
+      }
+    }
+    position: fixed;
+    right: 10px;
+    & > ul {
+      list-style-type: none;
+      padding-left: 0px;
+      margin-bottom: 0px;
+      @media all and (min-width: 769px) {
+        display: none;
+      }
+      li {
+        line-height: $lh--1-5;
+        font-size: $size-milli;
+        padding: 15px 40px;
+        color: $p-text;
+        cursor: pointer;
+        &:hover {
+          background: $purple-bg;
+        }
+        a {
+          color: $p-text;
+          &.active {
+            color: $purple;
+          }
+          text-decoration: none;
+        }
+        .active::before {
+          color: $purple !important;
+        }
+      }
+    }
+
+    &_item {
+      @media only screen and (max-width: 768px) {
+        padding-right: 0px;
+      }
+      .profilepicture {
+        border-radius: 50%;
+      }
+
+      padding-right: 15px;
+      font-size: $size-minor-big;
+
+      .icon-chat {
+        margin-top: 15px;
+
+        .path2:before {
+          font-size: $size-minor-big !important;
+        }
+      }
+
+      .icon-bellnotif .path1:before,
+      .icon-bellnotif .path2:before {
+        font-size: $size-minor-big !important;
+        cursor: pointer;
+      }
+      .navbar__link {
+        &.active {
+          color: $purple !important;
+        }
+      }
+      .dropdown-menu{
+        width: 145px;
+      }
+      .dropdown-item {
+        &:active {
+          background-color: $white-background;
+          color: $purple;
+        }
+      }
+    }
+  }
+}
+
+.btn {
+  @extend %button;
+
+  &-outline {
+    @extend %button-outline;
+  }
+
+  &-solid {
+    @extend %button-solid;
+  }
+
+  &-add {
+    &::before {
+      content: "+ ";
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  #sidebar {
+    display: none !important;
+  }
+
+  .dash {
+    width: 100% !important;
+  }
+}

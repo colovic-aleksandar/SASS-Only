@@ -1,0 +1,211 @@
+@import "../../../style";
+
+.predmeti {
+  position: relative;
+  margin-top: 125px;
+  width: 70%;
+}
+
+section.wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  margin-top: 7rem;
+
+  .predmeti-info {
+    margin-top: 20px;
+    .info {
+      a.link-active {
+        text-decoration: none;
+        color: $purple-hover !important;
+        padding-bottom: 12px;
+        border-bottom: 2px solid $purple-hover;
+      }
+      a.link {
+        margin-left: 25px;
+        color:$p-text;
+        &:first-child {
+          margin-left: 15px;
+        }
+        &:hover,
+        .link-active {
+          text-decoration: none;
+          color: $purple-hover;
+          padding-bottom: 12px;
+          border-bottom: 2px solid $purple-hover;
+        }
+      }
+      hr {
+        height: 2px;
+        color: $silver-chalice;
+        width: 100%;
+      }
+      border-radius: 15px;
+      box-shadow: 0px 2px 6px $white-box-shadow;
+      .heading {
+        font-size: $size-nav-icon;
+        margin-left: 25px !important;
+      }
+      .predmeti__table {
+        margin-top: 3rem;
+        table {
+          table-layout: fixed;
+          width: 100%;
+          .tablerow-link:hover {
+            cursor: pointer;
+            background-color: $white-background-opacity-60;
+          }
+        }
+
+        td {
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+.thead-light {
+  th[scope="col"] {
+    background-color: $purple-bg;
+    text-align: center;
+  }
+}
+
+.ml-74 {
+  margin-left: 7.4rem !important;
+}
+@media only screen and (max-width: 768px) {
+  h1 {
+    font-size:$size-minor-big!important;
+  }
+  p,
+  a,
+  span,
+  th,
+  td,
+  tr {
+    font-size: $size-milli;
+    &:hover,
+    &.link-active {
+      border-bottom: 0px !important;
+    }
+    &.link {
+      margin-left: 0px !important;
+    }
+  }
+
+  hr {
+    display: none;
+  }
+ 
+}
+
+.status--active {
+  font-size: $size-micro;
+  color: $purple;
+  background-color: $purple-bg;
+  padding: 3px 10px;
+  border-radius: 10px;
+  line-height: $lh--1-7;
+}
+.test {
+  background-color: $purple-bg;
+  border-radius: 5px;
+}
+.link-collapse {
+  transition: 0.5s all;
+  color: $place-text;
+  &:hover {
+    color: $p-text;
+    text-decoration: none;
+  }
+}
+select,
+input,
+option,
+input::placeholder {
+  color: $silver-chalice !important;
+  border-color: $border-white;
+
+  &:focus,
+  &:active {
+    outline: none !important;
+    border-color: $purple !important;
+    box-shadow: 0 0 0 0.1rem $purple-box-shadow !important;
+  }
+}
+
+small {
+  color: $p-text;
+  font-size: $size-milli;
+}
+
+.download-section {
+  background-color: $purple-bg;
+  border-radius: 10px;
+}
+
+.text-link {
+  text-decoration: underline;
+  color: $p-text;
+  cursor: pointer;
+}
+.text{
+  align-self: center;
+}
+
+.drag-area {
+  background-color: $purple-bg;
+  height: 200px;
+  width: 100%;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  .button-area {
+    position: relative;
+    top: 10px;
+  }
+}
+.drag-area.active {
+  .icon {
+    font-size: $size-peta;
+    color: $black;
+  }
+
+  .span {
+    font-size: $size-h4;
+    font-weight:$weight-medium;
+    color: $black;
+    margin: 10px 0 15px 0;
+  }
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+}
+
+form {
+  .form-bg,
+  .form-bg:focus,
+  .form-bg:active {
+    background-color: $purple-bg;
+    border: none;
+    box-shadow: none !important;
+    outline: none !important;
+    color: $p-text !important;
+
+    &::placeholder {
+      color: $p-text !important;
+    }
+  }
+}
+
+.form-header {
+  font-size: $size-minor-big;
+  font-weight: $weight-light;
+}
